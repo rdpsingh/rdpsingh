@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Rattan Deep Singh — Professor of Biotechnology, LPU</title>
+<meta name="description" content="Dr. Rattan Deep Singh, Ph.D. — Professor and Academic Operations Coordinator, School of Bioengineering and Biosciences, Lovely Professional University. Plant Biotechnology, Molecular Biology, Epigenetics, Cancer Biomarkers." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,600&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    /* Editorial paper-and-ink palette */
+    --paper:        #f5efe1;       /* warm cream paper */
+    --paper-2:      #efe7d3;       /* deeper paper for bands */
+    --paper-3:      #e9dfc6;       /* divider tone */
+    --ink:          #1c1a14;       /* near-black ink */
+    --ink-soft:     #3b362b;       /* body ink */
+    --ink-muted:    #6b6451;       /* secondary text */
+    --forest:       #1f3a2e;       /* forest green primary */
+    --forest-deep:  #14271f;
+    --forest-soft:  #34614a;
+    --gold:         #a8843a;       /* aged gold */
+    --gold-soft:    #c9a25a;
+    --gold-bright:  #d4af37;
+    --rule:         #c9b98f;       /* hairline rule */
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Lora', Georgia, 'Times New Roman', serif;
+    background: var(--paper);
+    color: var(--ink-soft);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    /* Subtle paper grain via layered radial-gradients */
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(168,132,58,0.04) 0, transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(31,58,46,0.04) 0, transparent 45%),
+      repeating-linear-gradient(0deg, rgba(0,0,0,0.012) 0 1px, transparent 1px 3px);
+    background-attachment: fixed;
+  }
+
+  ::selection { background: var(--gold); color: var(--paper); }
+
+  a { color: var(--forest); text-decoration: none; border-bottom: 1px solid rgba(31,58,46,.25); transition: all .2s ease; }
+  a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+  /* ------------------------------------------------------- */
+  /*  LAYOUT WRAPPERS                                         */
+  /* ------------------------------------------------------- */
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+  .wrap-narrow { max-width: 920px; margin: 0 auto; padding: 0 40px; }
+
+  section { padding: 90px 0; position: relative; }
+  section + section { border-top: 1px solid var(--paper-3); }
+
+  /* ------------------------------------------------------- */
+  /*  TYPOGRAPHY                                              */
+  /* ------------------------------------------------------- */
+  h1, h2, h3, h4 { font-family: 'Fraunces', 'Times New Roman', serif; color: var(--ink); font-weight: 600; letter-spacing: -0.01em; }
+
+  .eyebrow {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+    display: inline-block;
+  }
+  .eyebrow::before { content: "§ "; color: var(--gold-soft); }
+
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: var(--forest-deep);
+    line-height: 1.1;
+    margin-bottom: 8px;
+    letter-spacing: -0.015em;
+  }
+  .section-sub {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--ink-muted);
+    font-size: 18px;
+    margin-bottom: 48px;
+  }
+  .rule-gold {
+    width: 60px; height: 2px; background: var(--gold);
+    margin: 12px 0 28px;
+  }
+
+  p { margin-bottom: 1em; }
+
+  /* ------------------------------------------------------- */
+  /*  HERO                                                    */
+  /* ------------------------------------------------------- */
+  .topbar {
+    border-bottom: 1px solid var(--paper-3);
+    background: var(--paper);
+    padding: 18px 0;
+    font-family: 'Fraunces', serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .topbar .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .topbar .crest { color: var(--forest); font-weight: 600; }
+  .topbar nav a { margin-left: 24px; border-bottom: none; color: var(--ink-muted); font-size: 11px; }
+  .topbar nav a:hover { color: var(--forest); }
+
+  .hero {
+    padding: 90px 0 70px;
+    border-bottom: 2px double var(--rule);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 64px;
+    align-items: center;
+  }
+  .hero-meta {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 76px;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    color: var(--forest-deep);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .hero h1 .ampersand { color: var(--gold); font-style: italic; font-weight: 400; }
+  .hero .degree {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 26px;
+    color: var(--ink-muted);
+    margin-bottom: 22px;
+  }
+  .hero .position {
+    font-family: 'Lora', serif;
+    font-size: 19px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    margin-bottom: 6px;
+  }
+  .hero .affiliation {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--ink-muted);
+    margin-bottom: 28px;
+  }
+  .hero .contact-line {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--ink-soft);
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+  }
+  .hero .contact-line span { display: inline-flex; align-items: center; gap: 8px; }
+  .hero .contact-line .mark { color: var(--gold); font-family: 'Fraunces', serif; font-weight: 700; }
+
+  .portrait-wrap {
+    justify-self: end;
+    position: relative;
+  }
+  .portrait {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    box-shadow:
+      0 0 0 6px var(--paper),
+      0 0 0 8px var(--gold),
+      0 24px 48px -12px rgba(28,26,20,0.35),
+      0 8px 16px -8px rgba(31,58,46,0.25);
+    filter: saturate(1.02) contrast(1.02);
+  }
+  .portrait-caption {
+    text-align: center;
+    margin-top: 18px;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-muted);
+    letter-spacing: 0.05em;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  PROFILE + METRICS                                       */
+  /* ------------------------------------------------------- */
+  .profile-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .profile-text p {
+    font-size: 18px;
+    line-height: 1.75;
+    color: var(--ink-soft);
+  }
+  .profile-text p::first-letter {
+    font-family: 'Fraunces', serif;
+    font-size: 64px;
+    float: left;
+    line-height: 0.85;
+    padding: 6px 12px 0 0;
+    color: var(--forest);
+    font-weight: 700;
+  }
+
+  .metrics {
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    padding: 32px 28px;
+    position: relative;
+  }
+  .metrics::before {
+    content: "";
+    position: absolute; top: 8px; left: 8px; right: 8px; bottom: 8px;
+    border: 1px solid var(--rule);
+    pointer-events: none;
+  }
+  .metrics h4 {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .metric-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 20px;
+  }
+  .metric {
+    text-align: center;
+    padding: 8px 4px;
+  }
+  .metric .num {
+    font-family: 'Fraunces', serif;
+    font-size: 44px;
+    font-weight: 600;
+    color: var(--forest-deep);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .metric .lbl {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin-top: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  RESEARCH INTERESTS                                      */
+  /* ------------------------------------------------------- */
+  .interests-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--rule);
+    border-left: 1px solid var(--rule);
+  }
+  .interest {
+    padding: 26px 28px;
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    background: var(--paper);
+    transition: background .25s ease;
+  }
+  .interest:hover { background: var(--paper-2); }
+  .interest .num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    min-width: 30px;
+  }
+  .interest .name {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--forest-deep);
+    line-height: 1.3;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  TIMELINE — APPOINTMENTS                                 */
+  /* ------------------------------------------------------- */
+  .timeline {
+    position: relative;
+    padding-left: 32px;
+    border-left: 2px solid var(--rule);
+    margin-bottom: 50px;
+  }
+  .tl-item { position: relative; padding-bottom: 36px; }
+  .tl-item::before {
+    content: "";
+    position: absolute; left: -39px; top: 8px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--rule);
+  }
+  .tl-item:last-child::after {
+    content: "";
+    position: absolute; left: -33px; top: 28px; bottom: -36px;
+    width: 2px; background: var(--paper);
+  }
+  .tl-years {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+  .tl-role {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--forest-deep);
+    margin-bottom: 2px;
+  }
+  .tl-affil { font-family: 'Lora', serif; font-style: italic; color: var(--ink-muted); font-size: 16px; }
+
+  .admin-card, .foreign-card {
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    padding: 30px 32px;
+    margin-top: 28px;
+    position: relative;
+  }
+  .admin-card h3, .foreign-card h3 {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .admin-card .role-name {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--forest-deep);
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .admin-card .role-aff { font-style: italic; color: var(--ink-muted); margin-bottom: 18px; }
+  .admin-card ul {
+    list-style: none;
+    padding: 0;
+    columns: 2;
+    column-gap: 40px;
+  }
+  .admin-card li {
+    padding: 6px 0 6px 22px;
+    position: relative;
+    font-size: 15.5px;
+    line-height: 1.5;
+    break-inside: avoid;
+  }
+  .admin-card li::before {
+    content: "❦";
+    position: absolute; left: 0; top: 4px;
+    color: var(--gold);
+    font-size: 13px;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  EDUCATION                                               */
+  /* ------------------------------------------------------- */
+  .edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 32px;
+    background: var(--paper);
+    border-top: 2px solid var(--forest);
+    border-bottom: 2px solid var(--forest);
+  }
+  .edu-table th, .edu-table td {
+    padding: 18px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--rule);
+  }
+  .edu-table th {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: var(--paper-2);
+  }
+  .edu-table td {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    color: var(--ink-soft);
+  }
+  .edu-table .deg { font-family: 'Fraunces', serif; font-weight: 600; color: var(--forest-deep); font-size: 18px; }
+  .edu-table .yr { color: var(--gold); font-family: 'Fraunces', serif; font-weight: 600; }
+  .edu-table tr:last-child td { border-bottom: none; }
+
+  .thesis-block {
+    background: var(--paper-2);
+    border-left: 4px solid var(--gold);
+    padding: 26px 30px;
+    margin-top: 24px;
+  }
+  .thesis-block .label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .thesis-block .title {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: var(--forest-deep);
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  TECHNICAL EXPERTISE                                     */
+  /* ------------------------------------------------------- */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .skill-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 28px 26px;
+    position: relative;
+  }
+  .skill-card::before {
+    content: "";
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 3px; background: var(--gold);
+  }
+  .skill-card h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--forest-deep);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+    font-weight: 600;
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    display: inline-block;
+    font-family: 'Lora', serif;
+    font-size: 13.5px;
+    padding: 5px 12px;
+    background: var(--paper-2);
+    color: var(--ink-soft);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    line-height: 1.3;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  RESEARCH SUPERVISION                                    */
+  /* ------------------------------------------------------- */
+  .superv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    margin-bottom: 32px;
+  }
+  .superv-block {
+    background: var(--paper);
+    padding: 30px 32px;
+    border: 1px solid var(--rule);
+    position: relative;
+  }
+  .superv-block .head {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  .superv-block .count {
+    font-family: 'Fraunces', serif;
+    font-size: 28px;
+    color: var(--forest-deep);
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+  .superv-block ul { list-style: none; padding: 0; }
+  .superv-block li {
+    padding: 10px 0 10px 22px;
+    position: relative;
+    border-bottom: 1px dashed var(--rule);
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .superv-block li:last-child { border-bottom: none; }
+  .superv-block li::before {
+    content: "→";
+    position: absolute; left: 0; top: 11px;
+    color: var(--gold);
+    font-family: 'Fraunces', serif;
+  }
+  .superv-block li .yr {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--gold);
+    margin-left: 6px;
+  }
+
+  .pg-banner {
+    text-align: center;
+    background: var(--forest);
+    color: var(--paper);
+    padding: 30px 40px;
+    font-family: 'Fraunces', serif;
+    position: relative;
+  }
+  .pg-banner .big {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--gold-soft);
+    display: block;
+    line-height: 1;
+  }
+  .pg-banner .lbl {
+    font-style: italic;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    color: var(--paper);
+    margin-top: 8px;
+    display: block;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  PUBLICATIONS                                            */
+  /* ------------------------------------------------------- */
+  .pub-year {
+    margin-bottom: 50px;
+  }
+  .pub-year-head {
+    display: flex;
+    align-items: baseline;
+    gap: 24px;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--forest);
+  }
+  .pub-year-head .yr {
+    font-family: 'Fraunces', serif;
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--forest-deep);
+    letter-spacing: -0.03em;
+    line-height: 0.9;
+  }
+  .pub-year-head .yr-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+    margin-bottom: 8px;
+  }
+  .pub-year-head .yr-count {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+  }
+
+  .pub-list { list-style: none; padding: 0; }
+  .pub-item {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--paper-3);
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 18px;
+    align-items: baseline;
+  }
+  .pub-item:last-child { border-bottom: none; }
+  .pub-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    padding-top: 2px;
+  }
+  .pub-authors {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    margin-bottom: 6px;
+  }
+  .pub-authors b { color: var(--forest-deep); font-weight: 700; }
+  .pub-title {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--forest-deep);
+    line-height: 1.4;
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+  .pub-venue {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+  .pub-meta {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .doi {
+    font-family: 'Lora', serif;
+    font-size: 12.5px;
+    padding: 3px 10px;
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    color: var(--forest);
+    letter-spacing: 0.02em;
+    border-radius: 2px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .doi:hover { background: var(--forest); color: var(--paper); border-color: var(--forest); }
+  .if-badge {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 12.5px;
+    padding: 3px 10px;
+    background: var(--gold);
+    color: var(--paper);
+    letter-spacing: 0.05em;
+    border-radius: 2px;
+  }
+  .if-badge.high { background: var(--forest); color: var(--gold-soft); }
+
+  /* ------------------------------------------------------- */
+  /*  BOOK CHAPTERS                                           */
+  /* ------------------------------------------------------- */
+  .chapters-list { list-style: none; padding: 0; counter-reset: ch; }
+  .chapter {
+    counter-increment: ch;
+    padding: 22px 0 22px 60px;
+    border-bottom: 1px solid var(--paper-3);
+    position: relative;
+  }
+  .chapter::before {
+    content: counter(ch, decimal-leading-zero);
+    position: absolute; left: 0; top: 24px;
+    font-family: 'Fraunces', serif;
+    font-size: 28px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .chapter-title {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    color: var(--forest-deep);
+    line-height: 1.4;
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+  .chapter-pub {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    color: var(--ink-muted);
+    font-size: 15px;
+  }
+  .chapter:last-child { border-bottom: none; }
+
+  /* ------------------------------------------------------- */
+  /*  PATENTS                                                 */
+  /* ------------------------------------------------------- */
+  .patent-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 36px;
+  }
+  .patent-stat {
+    text-align: center;
+    padding: 26px 20px;
+    border: 1px solid var(--rule);
+    background: var(--paper);
+  }
+  .patent-stat .n {
+    font-family: 'Fraunces', serif;
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--forest-deep);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .patent-stat .l {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  .patent-list { list-style: none; padding: 0; }
+  .patent {
+    padding: 20px 0 20px 50px;
+    position: relative;
+    border-bottom: 1px solid var(--paper-3);
+  }
+  .patent::before {
+    content: "✦";
+    position: absolute; left: 0; top: 22px;
+    color: var(--gold);
+    font-size: 20px;
+  }
+  .patent-title { font-family: 'Fraunces', serif; font-size: 18px; color: var(--forest-deep); font-weight: 500; }
+  .patent-meta { font-family: 'Lora', serif; font-style: italic; color: var(--ink-muted); font-size: 14.5px; margin-top: 2px; }
+
+  /* ------------------------------------------------------- */
+  /*  CONFERENCES                                             */
+  /* ------------------------------------------------------- */
+  .conf-list { list-style: none; padding: 0; }
+  .conf-item {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--paper-3);
+    align-items: center;
+  }
+  .conf-item:last-child { border-bottom: none; }
+  .conf-year {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .conf-title { font-family: 'Fraunces', serif; font-size: 17px; color: var(--forest-deep); font-weight: 500; line-height: 1.4; }
+  .conf-venue { font-family: 'Lora', serif; font-style: italic; color: var(--ink-muted); font-size: 14.5px; margin-top: 2px; }
+  .conf-tag {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 12px;
+    padding: 4px 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 2px;
+  }
+  .conf-tag.oral { background: var(--forest); color: var(--gold-soft); }
+  .conf-tag.poster { background: var(--paper-2); color: var(--forest); border: 1px solid var(--rule); }
+
+  /* ------------------------------------------------------- */
+  /*  ACHIEVEMENTS                                            */
+  /* ------------------------------------------------------- */
+  .ach-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .ach {
+    padding: 24px 28px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--gold);
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--forest-deep);
+    font-weight: 500;
+  }
+
+  /* ------------------------------------------------------- */
+  /*  CONTACT FOOTER                                          */
+  /* ------------------------------------------------------- */
+  .contact-section {
+    background: var(--forest);
+    color: var(--paper);
+    border-top: none;
+    padding: 90px 0 60px;
+  }
+  .contact-section .section-title { color: var(--paper); }
+  .contact-section .section-sub { color: var(--gold-soft); }
+  .contact-section .eyebrow { color: var(--gold-bright); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+  }
+  .contact-info p { color: var(--paper); font-size: 17px; line-height: 1.8; }
+  .contact-info .ci-row {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(245,239,225,0.15);
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 18px;
+    align-items: baseline;
+  }
+  .contact-info .ci-label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+  .contact-info .ci-value { font-family: 'Lora', serif; font-size: 17px; color: var(--paper); }
+  .contact-info a { color: var(--paper); border-bottom-color: var(--gold-soft); }
+  .contact-info a:hover { color: var(--gold-bright); border-bottom-color: var(--gold-bright); }
+
+  .references h3 {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+    margin-bottom: 20px;
+  }
+  .ref-card {
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(245,239,225,0.15);
+  }
+  .ref-card:last-child { border-bottom: none; }
+  .ref-name { font-family: 'Fraunces', serif; font-size: 19px; color: var(--paper); font-weight: 500; margin-bottom: 4px; }
+  .ref-title { font-family: 'Lora', serif; font-style: italic; font-size: 14.5px; color: var(--gold-soft); line-height: 1.5; }
+
+  .colophon {
+    padding-top: 40px;
+    border-top: 1px solid rgba(245,239,225,0.15);
+    text-align: center;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--gold-soft);
+    letter-spacing: 0.06em;
+  }
+  .colophon .ornament { color: var(--gold-bright); margin: 0 12px; font-size: 16px; }
+
+  /* ------------------------------------------------------- */
+  /*  RESPONSIVE                                              */
+  /* ------------------------------------------------------- */
+  @media (max-width: 900px) {
+    section { padding: 64px 0; }
+    .wrap, .wrap-narrow { padding: 0 24px; }
+    .hero { padding: 50px 0 40px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; text-align: center; }
+    .hero h1 { font-size: 48px; }
+    .hero .degree { font-size: 21px; }
+    .portrait-wrap { justify-self: center; order: -1; }
+    .portrait { width: 220px; height: 220px; }
+    .hero .contact-line { justify-content: center; gap: 14px; font-size: 14px; }
+    .section-title { font-size: 32px; }
+    .topbar nav { display: none; }
+
+    .profile-grid { grid-template-columns: 1fr; gap: 36px; }
+    .interests-grid { grid-template-columns: 1fr; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .superv-grid { grid-template-columns: 1fr; }
+    .ach-grid { grid-template-columns: 1fr; }
+    .patent-summary { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .admin-card ul { columns: 1; }
+
+    .pub-year-head .yr { font-size: 40px; }
+    .pub-item { grid-template-columns: 1fr; gap: 4px; }
+    .pub-num { font-size: 12px; }
+
+    .conf-item { grid-template-columns: 1fr; gap: 6px; }
+    .conf-tag { justify-self: start; }
+
+    .edu-table thead { display: none; }
+    .edu-table, .edu-table tbody, .edu-table tr, .edu-table td { display: block; width: 100%; }
+    .edu-table tr { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+    .edu-table td { padding: 4px 0; border: none; }
+    .edu-table tr:last-child { border-bottom: none; }
+
+    .contact-info .ci-row { grid-template-columns: 1fr; gap: 4px; }
+  }
+
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 38px; }
+    .section-title { font-size: 26px; }
+    .metric .num { font-size: 36px; }
+    .pub-year-head .yr { font-size: 32px; }
+    .patent-stat .n { font-size: 40px; }
+    .pg-banner .big { font-size: 42px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== TOP BAR ============== -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="crest">⚜ Lovely Professional University &nbsp;·&nbsp; School of Bioengineering &amp; Biosciences</div>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ============== HERO ============== -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-meta">~ Faculty Page · est. 2024 ~</div>
+      <h1>Rattan Deep <span class="ampersand">&</span> Singh</h1>
+      <div class="degree">Ph.D. in Biotechnology</div>
+      <div class="position">Professor and Academic Operations Coordinator</div>
+      <div class="affiliation">School of Bioengineering and Biosciences · Lovely Professional University</div>
+      <div class="contact-line">
+        <span><span class="mark">✉</span> <a href="mailto:drrattandeep@gmail.com">drrattandeep@gmail.com</a></span>
+        <span><span class="mark">☏</span> +91 82838 47618</span>
+        <span><span class="mark">◉</span> Phagwara, Punjab, India</span>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <img src="profile.png" alt="Portrait of Dr. Rattan Deep Singh" class="portrait" />
+      <div class="portrait-caption">— Dr. Rattan Deep Singh —</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============== PROFILE + METRICS ============== -->
+<section id="profile">
+  <div class="wrap">
+    <div class="eyebrow">I · Professional Profile</div>
+    <h2 class="section-title">A career at the intersection of plant<br/>biotechnology, molecular biology &amp; epigenetics.</h2>
+    <div class="rule-gold"></div>
+
+    <div class="profile-grid">
+      <div class="profile-text">
+        <p>Distinguished academician and researcher with over fourteen years of experience in teaching, research supervision, curriculum development, and academic administration. Specialised in Plant Biotechnology, Molecular Biology, Epigenetics, Phytochemistry, Environmental Biotechnology, and Protein Biochemistry. Published extensively in high-impact international journals, with active contributions to interdisciplinary research integrating biotechnology, nanotechnology, and sustainable agriculture.</p>
+      </div>
+
+      <aside class="metrics">
+        <h4>Research Metrics</h4>
+        <div class="metric-row">
+          <div class="metric"><div class="num">12</div><div class="lbl">H-Index</div></div>
+          <div class="metric"><div class="num">2.5</div><div class="lbl">FWCI</div></div>
+          <div class="metric"><div class="num">~70</div><div class="lbl">Total Impact Factor</div></div>
+          <div class="metric"><div class="num">50+</div><div class="lbl">Publications</div></div>
+          <div class="metric"><div class="num">6</div><div class="lbl">Patents</div></div>
+          <div class="metric"><div class="num">14+</div><div class="lbl">Years in Academia</div></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============== RESEARCH INTERESTS ============== -->
+<section id="research">
+  <div class="wrap">
+    <div class="eyebrow">II · Research Interests</div>
+    <h2 class="section-title">Lines of inquiry.</h2>
+    <p class="section-sub">Eight intersecting domains spanning plant systems, molecular machinery, and environmental health.</p>
+
+    <div class="interests-grid">
+      <div class="interest"><span class="num">i.</span><span class="name">Plant Biotechnology &amp; Stress Physiology</span></div>
+      <div class="interest"><span class="num">ii.</span><span class="name">Molecular Biology &amp; Genetic Engineering</span></div>
+      <div class="interest"><span class="num">iii.</span><span class="name">Epigenetics &amp; Cancer Biomarkers</span></div>
+      <div class="interest"><span class="num">iv.</span><span class="name">Medicinal Plant Research</span></div>
+      <div class="interest"><span class="num">v.</span><span class="name">Genetic Polymorphism in Human Population</span></div>
+      <div class="interest"><span class="num">vi.</span><span class="name">Protein Purification &amp; Characterization</span></div>
+      <div class="interest"><span class="num">vii.</span><span class="name">Phytoremediation &amp; Environmental Biotechnology</span></div>
+      <div class="interest"><span class="num">viii.</span><span class="name">PGPR &amp; Plant Growth Regulators</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ACADEMIC APPOINTMENTS ============== -->
+<section id="appointments">
+  <div class="wrap">
+    <div class="eyebrow">III · Academic Appointments</div>
+    <h2 class="section-title">A timeline of teaching &amp; scholarship.</h2>
+    <div class="rule-gold"></div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-years">April 2024 — Present</div>
+        <div class="tl-role">Professor</div>
+        <div class="tl-affil">Department of Microbiology and Genetic Engineering · Lovely Professional University</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-years">June 2022 — March 2024</div>
+        <div class="tl-role">Associate Professor</div>
+        <div class="tl-affil">Lovely Professional University</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-years">June 2015 — June 2022</div>
+        <div class="tl-role">Assistant Professor</div>
+        <div class="tl-affil">Lovely Professional University</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-years">June 2012 — June 2015</div>
+        <div class="tl-role">Assistant Professor</div>
+        <div class="tl-affil">BFIT Group of Institutions</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-years">2008 — 2011</div>
+        <div class="tl-role">Research Fellow</div>
+        <div class="tl-affil">Doctoral Research · Hemvati Nandan Bahuguna Garhwal University</div>
+      </div>
+    </div>
+
+    <div class="admin-card">
+      <h3>Administrative Role</h3>
+      <div class="role-name">Academic Operations Coordinator</div>
+      <div class="role-aff">School of Bioengineering &amp; Biosciences, LPU · November 2016 — Present</div>
+      <ul>
+        <li>Curriculum development aligned with UGC &amp; NEP 2020</li>
+        <li>Conduct of Board of Studies</li>
+        <li>Implementation of Outcome-Based Education (NAAC, NBA, NIRF compliance)</li>
+        <li>Course allocation &amp; academic calendar verification</li>
+        <li>Ph.D. Oral Defence &amp; ETP evaluation</li>
+        <li>Faculty workload planning &amp; student sectioning</li>
+        <li>Implementation of new pedagogy &amp; initiatives</li>
+        <li>Framing of IKS curriculum</li>
+        <li>Identification of faculty requirements</li>
+      </ul>
+    </div>
+
+    <div class="foreign-card admin-card">
+      <h3>Foreign University Experience</h3>
+      <div class="role-name">Visiting Faculty — Faculty Exchange Programme</div>
+      <div class="role-aff">Hubei Normal University, China</div>
+      <p style="margin-top: 12px; font-size: 16px;">Delivered lectures to B.Sc. Biotechnology students over a one-month residency.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== EDUCATION ============== -->
+<section id="education">
+  <div class="wrap-narrow">
+    <div class="eyebrow">IV · Education</div>
+    <h2 class="section-title">Academic foundations.</h2>
+    <div class="rule-gold"></div>
+
+    <table class="edu-table">
+      <thead>
+        <tr><th>Degree</th><th>University</th><th>Year</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="deg">Ph.D. Biotechnology</td>
+          <td>Hemvati Nandan Bahuguna Garhwal University</td>
+          <td class="yr">2014</td>
+        </tr>
+        <tr>
+          <td class="deg">M.Sc. Biotechnology</td>
+          <td>HNB Garhwal University</td>
+          <td class="yr">2008</td>
+        </tr>
+        <tr>
+          <td class="deg">B.Sc. Biotechnology</td>
+          <td>Guru Nanak Dev University</td>
+          <td class="yr">2006</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="thesis-block">
+      <div class="label">Doctoral Thesis</div>
+      <div class="title">Evaluation of In Vitro Digestibility, Hemagglutinating Activity and Characteristics of Alpha-Amylase Inhibitor in Phaseolus vulgaris Cultivars of Uttarakhand</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TECHNICAL EXPERTISE ============== -->
+<section id="expertise">
+  <div class="wrap">
+    <div class="eyebrow">V · Technical Expertise</div>
+    <h2 class="section-title">Bench &amp; bioinformatics fluency.</h2>
+    <div class="rule-gold"></div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Molecular Biology</h3>
+        <div class="skill-tags">
+          <span class="tag">PCR</span>
+          <span class="tag">DNA / RNA Isolation</span>
+          <span class="tag">Plasmid Extraction</span>
+          <span class="tag">Restriction Digestion</span>
+          <span class="tag">Ligation</span>
+          <span class="tag">Transformation</span>
+          <span class="tag">Agarose Electrophoresis</span>
+          <span class="tag">SDS-PAGE</span>
+          <span class="tag">Molecular Cloning</span>
+          <span class="tag">Spectrophotometry</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Protein &amp; Biochemistry</h3>
+        <div class="skill-tags">
+          <span class="tag">Chromatography</span>
+          <span class="tag">Protein Purification</span>
+          <span class="tag">Enzyme Assays</span>
+          <span class="tag">α-Amylase Inhibitor Purification</span>
+          <span class="tag">Antioxidant Analysis</span>
+          <span class="tag">Phytochemical Analysis</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Microbiology</h3>
+        <div class="skill-tags">
+          <span class="tag">Microbial Isolation</span>
+          <span class="tag">Identification</span>
+          <span class="tag">Culture Maintenance</span>
+          <span class="tag">Antimicrobial Assays</span>
+          <span class="tag">Staining Techniques</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== RESEARCH SUPERVISION ============== -->
+<section id="supervision">
+  <div class="wrap">
+    <div class="eyebrow">VI · Research Supervision</div>
+    <h2 class="section-title">Mentorship &amp; doctoral guidance.</h2>
+    <div class="rule-gold"></div>
+
+    <div class="superv-grid">
+      <div class="superv-block">
+        <div class="head"><span>Ph.D. Awarded</span><span class="count">3</span></div>
+        <ul>
+          <li>Role of Melatonin &amp; PGPR in Thiamethoxam degradation <span class="yr">2024</span></li>
+          <li>Haptoglobin Gene Polymorphism in Diabetes &amp; CVD <span class="yr">2025</span></li>
+          <li>Anti-diabetic Potential of Alpha-Amylase Inhibitor <span class="yr">2025</span></li>
+        </ul>
+      </div>
+      <div class="superv-block">
+        <div class="head"><span>Ongoing Doctoral Work</span><span class="count">2</span></div>
+        <ul>
+          <li>Epigenetic methylation in urinary bladder cancer</li>
+          <li>PGPR in pesticide degradation</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pg-banner">
+      <span class="big">25+</span>
+      <span class="lbl">Postgraduate Projects Supervised</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PUBLICATIONS ============== -->
+<section id="publications">
+  <div class="wrap">
+    <div class="eyebrow">VII · Research Publications</div>
+    <h2 class="section-title">Scholarship in print, 2009 — 2026.</h2>
+    <p class="section-sub">Peer-reviewed contributions to international journals, organised by year of publication.</p>
+
+    <!-- 2026 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2026</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">3 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Kaur, A.; Arora, S.; Kumar, A.; Karnwal, A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Nature-based wastewater treatment technologies: A comprehensive review of constructed wetlands and vermifiltration.</div>
+            <div class="pub-venue">Cleaner Water, 2026.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.18520/cs/v129/i10/894-899" target="_blank" rel="noopener">DOI: 10.18520/cs/v129/i10/894-899</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Rehman, R.; Kumar, R.; <b>Singh, R.</b></div>
+            <div class="pub-title">Effect of Plant Growth Promoting Rhizobacteria (PGPR) and Plant Growth Regulators (PGR) on Antioxidant Properties of Chickpea (Cicer arietinum L.) in Presence of Toxic Effect of Thiamethoxam.</div>
+            <div class="pub-venue">Indian Journal of Agricultural Research, 2026.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.18805/IJARe.D-6377" target="_blank" rel="noopener">DOI: 10.18805/IJARe.D-6377</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iii</div>
+          <div>
+            <div class="pub-authors">Bala, R.; Garg, S.S.; Karnwal, A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Structural and functional characterization of eco-friendly biosurfactant lipopeptides and their cytotoxicity evaluation for environmental and pharmaceutical applications.</div>
+            <div class="pub-venue">Asian Journal of Pharmaceutical and Clinical Research, 2026, Vol. 19(1).</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.22159/ajpcr.2026v19i1.56586" target="_blank" rel="noopener">DOI: 10.22159/ajpcr.2026v19i1.56586</a></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2025 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2025</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">6 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Singh, A.; Mukherjee, B.; Rahul, G.; Singh, M.; Pabbineedi, J.V.; <b>Singh, R.D.</b></div>
+            <div class="pub-title">A dual-platform approach to DNA methylation profiling in blood and tissue for non-invasive diagnosis of urinary bladder cancer.</div>
+            <div class="pub-venue">Current Science, 2025, Vol. 129(10): 894–899.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.18520/cs/v129/i10/894-899" target="_blank" rel="noopener">DOI: 10.18520/cs/v129/i10/894-899</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Singh, A.; Mukherjee, B.; Rahul, G.; Singh, M.; <b>Singh, R.D.</b></div>
+            <div class="pub-title">Environmental and lifestyle factors in epigenetic regulation of bladder cancer: Impact on CALCA and CCNA1 gene methylation.</div>
+            <div class="pub-venue">Indian Journal of Biochemistry and Biophysics, 2025, Vol. 62(12).</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.56042/ijbb.v62i12.19651" target="_blank" rel="noopener">DOI: 10.56042/ijbb.v62i12.19651</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iii</div>
+          <div>
+            <div class="pub-authors">Puneet, R.; <b>Singh, R.D.</b>; Bhardwaj, V.; Upadhyay, A.K.; Kaur, M.; Garg, S.; Nagarwal, A.; Kaur, K.; Kumar, A.</div>
+            <div class="pub-title">Haptoglobin Polymorphisms: Translational Insights and Regenerative Potential in Disease Management.</div>
+            <div class="pub-venue">Regenerative Engineering and Translational Medicine, 2025.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.1007/s40883-025-00391-3" target="_blank" rel="noopener">DOI: 10.1007/s40883-025-00391-3</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iv</div>
+          <div>
+            <div class="pub-authors">Singh, A.; Amandeep, B.; Mukherjee, B.; Sharma, M.; R., Mukul; <b>Singh, R.D.</b></div>
+            <div class="pub-title">Epigenetic DNA methylation markers: a non-invasive diagnostic approach for urinary bladder cancer.</div>
+            <div class="pub-venue">Current Science, 2025, Vol. 128(4): 398–403.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">v</div>
+          <div>
+            <div class="pub-authors">Ahmad, H.A.; Farhana, L.N.U.; Haroon, U.; Saleem, H.; Anar, M.; Akbar, M.; Abbasi, K.; Rehman, A.; Zubair, M.S.; Kamal, A.; Chaudhary, H.J.; <b>Singh, R.</b>; El-Sheikh, M.A.; Munis, M.F.H.</div>
+            <div class="pub-title">Rhizospheric bacterial strain Pseudomonas putida and fungal strain Penicillium chrysogenum alleviate Fusarium wilt of tomato.</div>
+            <div class="pub-venue">European Journal of Plant Pathology, 2025.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.1007/s10658-024-02989-9" target="_blank" rel="noopener">DOI: 10.1007/s10658-024-02989-9</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">vi</div>
+          <div>
+            <div class="pub-authors">Karnwal, A.; Kumar, G.; <b>Singh, R.</b>; Selvaraj, M.; Malik, T.; Al Tawaha, A.R.M.</div>
+            <div class="pub-title">Natural biopolymers in edible coatings: Applications in food preservation.</div>
+            <div class="pub-venue">Food Chemistry-X, 2025, Vol. 25.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.1016/j.fochx.2025.102171" target="_blank" rel="noopener">DOI: 10.1016/j.fochx.2025.102171</a></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2024 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2024</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">8 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Kaur, L.; <b>Singh, R.</b>; Suttee, A.; Raish, M.</div>
+            <div class="pub-title">Purification, characterization and molecular docking studies of analogous alpha amylase inhibitor compounds.</div>
+            <div class="pub-venue">Journal of King Saud University – Science, 2024, Vol. 36(8): 103521.</div>
+            <div class="pub-meta"><span class="if-badge">IF 3.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Shabir, M.; Bari, B.; Ali, N.; Nisa, Z.; <b>Singh, R.</b>; Farah, M.A.</div>
+            <div class="pub-title">Impact of olive oil and potassium carbonate pretreatment on physico-chemical properties of sun-dried Sundar Khani raisins (Vitis vinifera L.).</div>
+            <div class="pub-venue">Journal of King Saud University – Science, 2024, Vol. 36(8): 103465.</div>
+            <div class="pub-meta"><span class="if-badge">IF 3.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iii</div>
+          <div>
+            <div class="pub-authors">Makhdum, M.I.; Abid, M.; Hameed, R.; Balooch, S.; Noreen, S.; Akhter, M.S.; Iqbal, U.; Abbas, A.; Farah, M.A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Influence of phosphorous fertilizer on mineral nutrition and yield attributes of wheat: Acquisition with PSTOL1 gene for arid environment.</div>
+            <div class="pub-venue">Journal of King Saud University – Science, 2024, Vol. 36(8): 103485.</div>
+            <div class="pub-meta"><span class="if-badge">IF 3.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iv</div>
+          <div>
+            <div class="pub-authors">Altaf, M.M.; Ashraf, S.; Khan, M.Q.N.; Noreen, S.; Anwar, M.; Almeer, R.; <b>Singh, R.</b>; Rehman, A.U.</div>
+            <div class="pub-title">Silicon oxide nanoparticle mitigated the vanadium toxicity in cucumber (Cucumis sativus L.).</div>
+            <div class="pub-venue">South African Journal of Botany, 2024, Vol. 170: 348–357.</div>
+            <div class="pub-meta"><span class="if-badge">IF 2.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">v</div>
+          <div>
+            <div class="pub-authors">Mehmood, H.M.; Ashraf, M.Y.; Almas, H.I.; Ali, Z.N.; Khaliq, B.; Ansari, M.A.; <b>Singh, R.</b>; Gul, S.</div>
+            <div class="pub-title">Synergistic effects of soil and foliar nano-biochar on growth, nitrogen metabolism and mineral uptake in wheat varieties.</div>
+            <div class="pub-venue">Journal of King Saud University – Science, 2024, Vol. 36(8): 103392.</div>
+            <div class="pub-meta"><span class="if-badge">IF 3.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">vi</div>
+          <div>
+            <div class="pub-authors">Balal, R.M.; Javed, S.A.; Jaffar, M.T.; Sadaf, A.; Paray, B.A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Heavy metal toxicity induced by sewage water treatment in vegetables alleviated by brassinosteroid and silicon supplementation.</div>
+            <div class="pub-venue">Journal of King Saud University – Science, 2024, Vol. 36(8): 103310.</div>
+            <div class="pub-meta"><span class="if-badge">IF 3.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">vii</div>
+          <div>
+            <div class="pub-authors">Khan, A.N.; Hassan, M.N.; Keyani, R.; Amir, H.Z.; Raish, M.; <b>Singh, R.</b>; Yasmin, H.</div>
+            <div class="pub-title">Potential of Lactobacillus spp. to enhance wheat growth under drought and heat stress.</div>
+            <div class="pub-venue">Journal of King Saud University – Science, 2024, Vol. 36(9): 103334.</div>
+            <div class="pub-meta"><span class="if-badge">IF 3.7</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">viii</div>
+          <div>
+            <div class="pub-authors">Jan, S.; Bhardwaj, R.; Sharma, N.R.; <b>Singh, R.</b></div>
+            <div class="pub-title">Unravelling the Role of Plant Growth Regulators and PGPR in Phytoremediation.</div>
+            <div class="pub-venue">Journal of Plant Growth Regulation, 2024.</div>
+            <div class="pub-meta">
+              <a class="doi" href="https://doi.org/10.1007/s00344-024-11284-0" target="_blank" rel="noopener">DOI: 10.1007/s00344-024-11284-0</a>
+              <span class="if-badge high">IF 4.8</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2023 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2023</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">2 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Jan, S.; Singh, B.; Bhardwaj, R.; <b>Singh, R.</b>; Alsahli, A.A.; Kaushik, P.; Ahmad, P.</div>
+            <div class="pub-title">Thiamethoxam detoxification in Brassica juncea by Pseudomonas putida.</div>
+            <div class="pub-venue">Chemosphere, Vol. 342, 2023: 140111.</div>
+            <div class="pub-meta"><span class="if-badge high">IF 8.8</span></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Wani, A.K.; Akhtar, N.; Mir, T.U.G.; <b>Singh, R.</b>; et al.</div>
+            <div class="pub-title">Targeting apoptotic pathway of cancer cells with phytochemicals and nanomaterials.</div>
+            <div class="pub-venue">Biomolecules, 2023, Vol. 13(2): 194.</div>
+            <div class="pub-meta">
+              <a class="doi" href="https://doi.org/10.3390/biom13020194" target="_blank" rel="noopener">DOI: 10.3390/biom13020194</a>
+              <span class="if-badge high">IF 6.5</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2022 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2022</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">4 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors"><b>Singh, R.</b>; Dobriyal, A.K.; Singh, R.D.; De los Ríos-Escalanted, P.</div>
+            <div class="pub-title">Evaluation of inhibitory activity, purification and X-ray crystallography of Alpha-Amylase inhibitor from Phaseolus vulgaris cultivars of Uttarakhand, India.</div>
+            <div class="pub-venue">Brazilian Journal of Biology, 2022.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.1590/1519-6984.253180" target="_blank" rel="noopener">DOI: 10.1590/1519-6984.253180</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Kaur, L.; Shabnam; Suttee, A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Alpha amylase inhibitor as an Anti-diabetic potential from medicinal plants: A Review.</div>
+            <div class="pub-venue">International Journal of Ayurvedic Medicine, Vol. 13(4), 2022: 925–932.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iii</div>
+          <div>
+            <div class="pub-authors">Singh, G.; <b>Singh, R.D.</b></div>
+            <div class="pub-title">Lectins: A review on its physico-chemical properties.</div>
+            <div class="pub-venue">IJBPAS, Vol. 11(1), 2022: 291–304.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iv</div>
+          <div>
+            <div class="pub-authors">Prasad, S.; <b>Singh, R.</b></div>
+            <div class="pub-title">Microbial degradation of organophosphorus compounds: A Review.</div>
+            <div class="pub-venue">IJBPAS, Vol. 11(2), 2022: 492–499.</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2021 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2021</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">7 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Wani, A.K.; Akhtar, N.; Mir, T.U.G.; <b>Singh, R.</b></div>
+            <div class="pub-title">Extraction designs and therapeutic attributes associated with limonene: A review.</div>
+            <div class="pub-venue">Plant Archives, Vol. 21(Suppl. 1), 2021: 1608–1620.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Bhat, M.S.; Lakshmi, M.A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Bioplastic from Waste: A Short Review.</div>
+            <div class="pub-venue">Biological Forum – An International Journal, Vol. 13(1), 2021: 638–644.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iii</div>
+          <div>
+            <div class="pub-authors">Kour, A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Sida Acuta Burm. fill.: Potential benefits.</div>
+            <div class="pub-venue">International Journal of Ayurvedic Medicine, Vol. 13(2), 2021: 313–320.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iv</div>
+          <div>
+            <div class="pub-authors">Lakshmi, M.A.; Sharma, V.; <b>Singh, R.</b></div>
+            <div class="pub-title">Medicinal properties of strawberry: A short review.</div>
+            <div class="pub-venue">Plant Cell Biotechnology and Molecular Biology, Vol. 22(33–34), 2021: 99–105.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">v</div>
+          <div>
+            <div class="pub-authors">Mishra, S.; <b>Singh, R.</b></div>
+            <div class="pub-title">In-vitro protein and starch digestibility of seeds in legumes.</div>
+            <div class="pub-venue">International Journal of Botany Studies, Vol. 6(3), 2021: 13–19.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">vi</div>
+          <div>
+            <div class="pub-authors">Bhadra, A.; <b>Singh, R.</b></div>
+            <div class="pub-title">Phytochemical properties of guava plants (Psidium guajava): A review.</div>
+            <div class="pub-venue">Sustainability, Agri, Food and Environmental Research, Vol. 11(1), 2021.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.7770/safer-V11N1-art2385" target="_blank" rel="noopener">DOI: 10.7770/safer-V11N1-art2385</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">vii</div>
+          <div>
+            <div class="pub-authors">Wani, A.K.; <b>Singh, R.</b>; Akhtar, N.</div>
+            <div class="pub-title">Limonene extraction from citrus zest and evaluation of antimicrobial activity.</div>
+            <div class="pub-venue">Journal of Horticultural Science, Vol. 16(2), 2021: 309–314.</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2017 - 2016 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2017 — 2016</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">2 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Kumar, A.; Bhatt, T.A.; <b>Singh, R.</b></div>
+            <div class="pub-title">In vitro antimicrobial activity of extracts and isolated compounds from Delbergia stipulacea Roxb. leaves.</div>
+            <div class="pub-venue">AIP Conference Proceedings, Vol. 1860, 2017: 0200671.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Manzoor, S.; Aslam, I.; <b>Singh, R.</b></div>
+            <div class="pub-title">Comparative analysis of trypsin inhibitor activity in common pulses and its partial purification.</div>
+            <div class="pub-venue">Journal of Chemical and Pharmaceutical Research, Vol. 8(8), 2016: 382–386.</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2011 - 2010 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2011 — 2010</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">4 publications</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors"><b>Singh, R.</b>; Mishra, J.; Dobriyal, A.K.; Aradhana</div>
+            <div class="pub-title">Comparative analysis of physiochemical properties of lectins from Phaseolus vulgaris landraces of Uttarakhand.</div>
+            <div class="pub-venue">Journal of Pharmaceuticals and Biomedical Sciences, Vol. 5(5), 2011.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">ii</div>
+          <div>
+            <div class="pub-authors">Mishra, J.; <b>Singh, R.</b>; Jadon, V.S.; Gusain, M.P.; Aradhana</div>
+            <div class="pub-title">HPTLC Profile of Quercetin content of common bean landraces growing in Uttarakhand.</div>
+            <div class="pub-venue">American Journal of Food Technology, 2011.</div>
+            <div class="pub-meta"><a class="doi" href="https://doi.org/10.3923/ajft.2011" target="_blank" rel="noopener">DOI: 10.3923/ajft.2011</a></div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iii</div>
+          <div>
+            <div class="pub-authors"><b>Singh, R.</b>; Mishra, J.; Dobriyal, A.K.; Jadon, V.S.; Aradhana</div>
+            <div class="pub-title">Effects of processing on digestibility of selected common bean landraces grown in Uttarakhand (India).</div>
+            <div class="pub-venue">International Journal of Biochemistry and Biotechnology, Vol. 6(6), 2010.</div>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-num">iv</div>
+          <div>
+            <div class="pub-authors"><b>Singh, R.</b>; Mishra, J.; Jadon, V.S.; Aradhana</div>
+            <div class="pub-title">Assessment of phenolic components and antioxidative activities of Phaseolus vulgaris.</div>
+            <div class="pub-venue">International Journal of Integrative Biology, Vol. 6(1), 2010.</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 2009 -->
+    <div class="pub-year">
+      <div class="pub-year-head">
+        <div class="yr">2009</div>
+        <div class="yr-rule"></div>
+        <div class="yr-count">1 publication</div>
+      </div>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <div class="pub-num">i</div>
+          <div>
+            <div class="pub-authors">Mishra, J.; <b>Singh, R.</b>; Aradhana</div>
+            <div class="pub-title">Phytochemical investigation and in vitro antioxidant potential of Murraya koengii.</div>
+            <div class="pub-venue">International Journal of Integrative Biology, Vol. 7(3), 2009.</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============== BOOK CHAPTERS ============== -->
+<section id="chapters">
+  <div class="wrap-narrow">
+    <div class="eyebrow">VIII · Book Chapters</div>
+    <h2 class="section-title">Contributions to edited volumes.</h2>
+    <div class="rule-gold"></div>
+
+    <ol class="chapters-list">
+      <li class="chapter">
+        <div class="chapter-title">Significance of mineral nutrients in combating salinity in food crops</div>
+        <div class="chapter-pub">Springer · 2021</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">Heavy Metal Contamination in Plants: Sources and Effects</div>
+        <div class="chapter-pub">CRC Press · 2022</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">Therapeutic Uses of Coriander</div>
+        <div class="chapter-pub">CRC Press · 2022</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">Salicylic acid and ROS crosstalk in plants for pathogen resistance</div>
+        <div class="chapter-pub">Nova Science · 2022</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">Novel and Innovative Strategies for Food Packaging Processes</div>
+        <div class="chapter-pub">CRC Press · 2022</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">CRISPR/CAS9 Technologies for Abiotic Stress Tolerance</div>
+        <div class="chapter-pub">Bentham Science · 2022</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">Strigolactones and hormonal crosstalk</div>
+        <div class="chapter-pub">CRC Press · 2022</div>
+      </li>
+      <li class="chapter">
+        <div class="chapter-title">Karrikins and plant growth regulation</div>
+        <div class="chapter-pub">CRC Press · 2022</div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============== PATENTS ============== -->
+<section id="patents">
+  <div class="wrap-narrow">
+    <div class="eyebrow">IX · Patents</div>
+    <h2 class="section-title">Innovation portfolio.</h2>
+    <div class="rule-gold"></div>
+
+    <div class="patent-summary">
+      <div class="patent-stat">
+        <div class="n">6</div>
+        <div class="l">Total Patents</div>
+      </div>
+      <div class="patent-stat">
+        <div class="n">2</div>
+        <div class="l">Published</div>
+      </div>
+      <div class="patent-stat">
+        <div class="n">4</div>
+        <div class="l">Filed</div>
+      </div>
+    </div>
+
+    <ul class="patent-list">
+      <li class="patent">
+        <div class="patent-title">Herbal Hair Care Formulation</div>
+        <div class="patent-meta">Published · 2021</div>
+      </li>
+      <li class="patent">
+        <div class="patent-title">Wastewater Filtering System</div>
+        <div class="patent-meta">Published · 2021</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============== CONFERENCES ============== -->
+<section id="conferences">
+  <div class="wrap">
+    <div class="eyebrow">X · Conferences, Symposia &amp; Presentations</div>
+    <h2 class="section-title">Scholarly engagement.</h2>
+    <div class="rule-gold"></div>
+
+    <ul class="conf-list">
+      <li class="conf-item">
+        <div class="conf-year">2007</div>
+        <div>
+          <div class="conf-title">National Conference on Microbial Diversity</div>
+          <div class="conf-venue">SBSPGI, Dehradun</div>
+        </div>
+        <span class="conf-tag poster">Poster</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2008</div>
+        <div>
+          <div class="conf-title">National Science Day</div>
+          <div class="conf-venue">SBSPGI, Dehradun</div>
+        </div>
+        <span class="conf-tag poster">Poster</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2008</div>
+        <div>
+          <div class="conf-title">Uttarakhand State Science Congress</div>
+          <div class="conf-venue">IIT Roorkee</div>
+        </div>
+        <span class="conf-tag poster">Poster</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2009</div>
+        <div>
+          <div class="conf-title">National Symposium on Biomedical Sciences</div>
+          <div class="conf-venue">SBSPGI, Dehradun</div>
+        </div>
+        <span class="conf-tag oral">Oral</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2009</div>
+        <div>
+          <div class="conf-title">International Seminar on Environment Conservation</div>
+          <div class="conf-venue">MKP, Dehradun</div>
+        </div>
+        <span class="conf-tag poster">Poster</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2009</div>
+        <div>
+          <div class="conf-title">Uttarakhand State Science Congress</div>
+          <div class="conf-venue">GB Pant University</div>
+        </div>
+        <span class="conf-tag oral">Oral</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2010</div>
+        <div>
+          <div class="conf-title">International Conference on Biomolecules in Food Security</div>
+          <div class="conf-venue">BHU, Varanasi</div>
+        </div>
+        <span class="conf-tag poster">Poster</span>
+      </li>
+      <li class="conf-item">
+        <div class="conf-year">2010</div>
+        <div>
+          <div class="conf-title">International Conference on Bioinformatics &amp; Biotechnology</div>
+          <div class="conf-venue">SKAUST, J&amp;K</div>
+        </div>
+        <span class="conf-tag oral">Oral</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============== ACHIEVEMENTS ============== -->
+<section id="achievements">
+  <div class="wrap-narrow">
+    <div class="eyebrow">XI · Professional Achievements</div>
+    <h2 class="section-title">Recognition &amp; service.</h2>
+    <div class="rule-gold"></div>
+
+    <div class="ach-grid">
+      <div class="ach">GATE Qualified — 2010</div>
+      <div class="ach">Faculty Exchange — China</div>
+      <div class="ach">Academic Leadership Roles at LPU</div>
+      <div class="ach">Active Reviewer for International Journals</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT + REFERENCES FOOTER ============== -->
+<section id="contact" class="contact-section">
+  <div class="wrap">
+    <div class="eyebrow">XII · Get in Touch</div>
+    <h2 class="section-title">Contact &amp; references.</h2>
+    <p class="section-sub">For research collaboration, doctoral supervision enquiries, or invited lectures.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="ci-row">
+          <div class="ci-label">Email</div>
+          <div class="ci-value"><a href="mailto:drrattandeep@gmail.com">drrattandeep@gmail.com</a></div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-label">Telephone</div>
+          <div class="ci-value">+91 82838 47618</div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-label">Department</div>
+          <div class="ci-value">Microbiology &amp; Genetic Engineering</div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-label">School</div>
+          <div class="ci-value">School of Bioengineering &amp; Biosciences</div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-label">Institution</div>
+          <div class="ci-value">Lovely Professional University</div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-label">Location</div>
+          <div class="ci-value">Phagwara, Punjab, India</div>
+        </div>
+      </div>
+
+      <div class="references">
+        <h3>References</h3>
+        <div class="ref-card">
+          <div class="ref-name">Dr. A.K. Dobriyal</div>
+          <div class="ref-title">Professor &amp; Dean, Life Sciences<br/>Hemvati Nandan Bahuguna Garhwal University</div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-name">Dr. Vikash Singh Jadon</div>
+          <div class="ref-title">Associate Professor<br/>Swami Rama Himalayan University</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="colophon">
+      <span class="ornament">❦</span>
+      Faculty page of Dr. Rattan Deep Singh
+      <span class="ornament">·</span>
+      Lovely Professional University
+      <span class="ornament">·</span>
+      Phagwara, Punjab
+      <span class="ornament">❦</span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
